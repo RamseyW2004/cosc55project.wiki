@@ -1,4 +1,4 @@
-The following are references, tutorials, documentations that we might use to implement our service:
+The following are references, tutorials, and documentations that we might use to implement our service:
 
 Docs
 * [AWS CloudHSM User Guide](https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html)

@@ -1,0 +1,1 @@
+Welcome to the cosc55project wiki! This is the cloud security solution for Moiz and Ramsey in COCS 55 Summer 2024. Our project is in the field of "Securing data in transit with a Public Key Infrastructure".

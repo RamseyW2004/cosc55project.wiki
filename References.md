@@ -1,7 +1,6 @@
 The following are references, tutorials, and documentations that we might use to implement our service:
 
 Docs
-* [AWS public key infrastructure (PKI) services and tools](https://docs.aws.amazon.com/crypto/latest/userguide/awspki-service-toplevel.html)
 * [AWS CloudHSM User Guide](https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html)
 * [AWS Certificate Manager User Guide](https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html)
 * [AWS Key Management Service Developer Guide](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html)

@@ -11,3 +11,4 @@ Concepts
 
 Tutorials
 * [UK's National Cyber Security Centre: Design and build a privately hosted Public Key Infrastructure](https://www.ncsc.gov.uk/collection/in-house-public-key-infrastructure/introduction-to-public-key-infrastructure)
+* [Microsoft Public Key Infrastructure on AWS](https://aws.amazon.com/solutions/implementations/microsoft-pki/)

@@ -30,7 +30,7 @@ Choose the ‘1 per AZ’ option in the NAT Gateway field - this will be needed 
 
 ***
 
-## Task 2: Create Launch Template
+## Task 2: Create EC2 Launch Template
 
 1. Go to the EC2 launch template dashboard
 <img width="732" alt="Screenshot 2024-08-19 at 9 19 46 PM" src="https://github.com/user-attachments/assets/88b708ef-62b9-4001-b368-7f93ef9fd17c">

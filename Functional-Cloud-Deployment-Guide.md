@@ -85,7 +85,7 @@ Choose the ‘1 per AZ’ option in the NAT Gateway field - this will be needed 
 
 ***
 
-5. For our organization, we will be using two servers. Adjust the desired capacity according to the needs of your organization. Make sure you adjust the max desired capacity to the needs of your organization as well. In our case we will be using two servers maximum. Keep the rest of the defaults on this page. 
+5. For this example, we will be using two servers. Adjust the desired capacity according to the needs of your organization. Make sure you adjust the max desired capacity to the needs of your organization as well. In our case we will be using two servers maximum. Keep the rest of the defaults on this page. 
 <img width="606" alt="Screenshot 2024-08-19 at 9 25 40 PM" src="https://github.com/user-attachments/assets/06f4cf89-34d9-4150-96cb-4a6aed7bbcbc">
 
 ***

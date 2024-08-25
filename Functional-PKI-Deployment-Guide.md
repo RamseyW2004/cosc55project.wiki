@@ -8,7 +8,7 @@ Needed:
 ## Step 1: Deploy and Configure the Root CA
 1. Launch an EC2 Ubuntu instance in a private subnet of the VPC of the organization. Choose a security group that will allow SSH. Choose your key-pair in order to SSH. This instance will be your Root CA, so name it accordingly.
 
-<img width="379" alt="Screenshot 2024-08-25 at 5 20 30 PM" src="https://github.com/user-attachments/assets/94ce3176-b33a-43ad-b055-218014a9d135">
+> <img width="379" alt="Screenshot 2024-08-25 at 5 20 30 PM" src="https://github.com/user-attachments/assets/94ce3176-b33a-43ad-b055-218014a9d135">
 
 2. SCP transfer your key-pair into one of your web servers
 3. SSH into that webserver

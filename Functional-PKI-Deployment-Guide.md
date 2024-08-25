@@ -60,10 +60,25 @@ Needed:
 ## Step 2: Issue certificates to the web servers with the CA
 1. SSH into the first web server that you will be certifying
 2. Generate a private key for the web server and a certificate signing request (CSR)
-3. SCP the CSR into the rootCA
+
+> <img width="527" alt="Screenshot 2024-08-25 at 5 28 41 PM" src="https://github.com/user-attachments/assets/43b52e92-a707-4375-ae8a-4d57273a60d7">
+
+3. SCP the CSR into the root CA
+
+> <img width="1340" alt="Screenshot 2024-08-25 at 5 29 19 PM" src="https://github.com/user-attachments/assets/e98a474a-f672-43e4-a74a-0cfb6d683b61">
+
 4. SSH into the CA and sign the CSR, which will generate a certificate (enter in the passphrase from earlier)
+
+> <img width="807" alt="Screenshot 2024-08-25 at 5 29 45 PM" src="https://github.com/user-attachments/assets/836594b6-9d49-47f8-9bac-9f8a0cfad41b">
+
 5. Verify the certificate has been properly issue
+
+> <img width="463" alt="Screenshot 2024-08-25 at 5 30 16 PM" src="https://github.com/user-attachments/assets/38fc1da0-f263-40a6-8202-b7868860dd91">
+
 6. SCP the certificate back to the web server
+
+> <img width="923" alt="Screenshot 2024-08-25 at 5 30 37 PM" src="https://github.com/user-attachments/assets/67dbcabb-b6bd-4ad9-9151-05f83ed416bc">
+
 7. Repeat this process for the second web server (or for however many you are setting up)
 
 ## Step 3: Install the SSL certificate and the private key on the web servers

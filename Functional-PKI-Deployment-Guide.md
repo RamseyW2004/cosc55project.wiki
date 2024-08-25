@@ -2,8 +2,10 @@
 
 [_PDF GUIDE_](https://github.com/user-attachments/files/16742204/milestone.4.solution.deployment.guide.pdf)
 
-For a statement on what security issues our solution addresses and an overview of our security solution, check out [this wiki page](https://github.com/RamseyW2004/cosc55project/wiki/Problem-and-Solution-Overview).
+_For a statement on what security issues our solution addresses and an overview of our security solution, check out [this wiki page](https://github.com/RamseyW2004/cosc55project/wiki/Problem-and-Solution-Overview)._
 
+
+***
 
 
 Needed:

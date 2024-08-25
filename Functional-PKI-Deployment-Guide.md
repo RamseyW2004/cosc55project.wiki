@@ -117,5 +117,10 @@ Needed:
 
 ## Step 5: Verify certificates are trusted and that the PKI is functional
 1. If you named the common name of your certificate other than the IP of your webserver, edit your /etc/hosts file to associate the IP with the name you listed on the certificate. For example, for web server A:
+
+> <img width="748" alt="Screenshot 2024-08-25 at 5 36 49 PM" src="https://github.com/user-attachments/assets/dca54f15-6ec3-4676-9aa0-66432b2ab6c1">
+
 2. From another web server, run curl with the -v tag to confirm that the SSL certificate has been accepted by this web server as a legitimate signed certificate 
 
+> <img width="435" alt="Screenshot 2024-08-25 at 5 37 20 PM" src="https://github.com/user-attachments/assets/1baac1ab-dbb1-4b77-9592-8a2b47d71ffd">
+> <img width="351" alt="Screenshot 2024-08-25 at 5 38 05 PM" src="https://github.com/user-attachments/assets/17bc4131-67a0-430a-91fb-5d394a0529f5">

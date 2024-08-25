@@ -1,5 +1,8 @@
 # Functional PKI Deployment Guide
 
+[_PDF GUIDE_](https://github.com/user-attachments/files/16742204/milestone.4.solution.deployment.guide.pdf)
+
+
 Needed:
 * VPC of your organization with two public subnets and at least one private subnet
 * Two EC2 webservers, one in each public subnet

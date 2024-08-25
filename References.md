@@ -13,6 +13,7 @@ Concepts
 * [IBM: Digital Certificates](https://www.ibm.com/docs/en/integration-bus/10.0?topic=overview-digital-certificates)
 * [AWS PKI services](https://docs.aws.amazon.com/crypto/latest/userguide/awspki-overview.html)
 * [CertMike Explains Digital Certificates](https://www.youtube.com/watch?v=BUQ3oQ-ikQY)
+* [Reddit: Is a multi-tier PKI required, or can I deploy a single-tier PKI to production?](https://www.reddit.com/r/sysadmin/comments/18pojai/is_a_multitier_pki_required_or_can_i_deploy_a/)
 
 Tutorials
 * [UK's National Cyber Security Centre: Design and build a privately hosted Public Key Infrastructure](https://www.ncsc.gov.uk/collection/in-house-public-key-infrastructure/introduction-to-public-key-infrastructure)

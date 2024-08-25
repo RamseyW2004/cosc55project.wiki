@@ -1,3 +1,5 @@
+# Functional PKI Deployment Guide
+
 Needed:
 * VPC of your organization with two public subnets and at least one private subnet
 * Two EC2 webservers, one in each public subnet
@@ -40,7 +42,7 @@ Needed:
 1. SCP each server’s certificate to the other (or to however many web servers you are using)
 2. Add the other server’s certificate to each of the web servers trusted certificates, and update the ca certificates
 
-Step 5: Verify certificates are trusted and that the PKI is functional
+## Step 5: Verify certificates are trusted and that the PKI is functional
 1. If you named the common name of your certificate other than the IP of your webserver, edit your /etc/hosts file to associate the IP with the name you listed on the certificate. For example, for web server A:
 2. From another web server, run curl with the -v tag to confirm that the SSL certificate has been accepted by this web server as a legitimate signed certificate 
 

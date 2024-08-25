@@ -24,7 +24,7 @@ Needed:
 
 5. Do a general update as well as an SSL update on the web server
 
-<img width="456" alt="Screenshot 2024-08-25 at 5 24 21 PM" src="https://github.com/user-attachments/assets/4521baa0-f99a-4b93-ba78-27adaf6fb922">
+> <img width="456" alt="Screenshot 2024-08-25 at 5 24 21 PM" src="https://github.com/user-attachments/assets/4521baa0-f99a-4b93-ba78-27adaf6fb922">
 
 6. SSH into the Root CA using its private IP
 

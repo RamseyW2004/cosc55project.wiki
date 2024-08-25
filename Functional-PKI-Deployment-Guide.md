@@ -2,3 +2,45 @@ Needed:
 * VPC of your organization with two public subnets and at least one private subnet
 * Two EC2 webservers, one in each public subnet
   * If you followed our cloud deployment guide, you created these with your auto scaling group
+
+## Step 1: Deploy and Configure the Root CA
+1. Launch an EC2 Ubuntu instance in a private subnet of the VPC of the organization. Choose a security group that will allow SSH. Choose your key-pair in order to SSH. This instance will be your Root CA, so name it accordingly.
+2. SCP transfer your key-pair into one of your web servers
+3. SSH into that webserver
+4. SCP transfer your key-pair into the Root CA from the web server
+5. Do a general update as well as an SSL update on the web server
+6. SSH into the Root CA using its private IP
+7. Do a general update as well as an SSL update on the Root CA
+8. Set up a working CA directory under the name of “demoCA” (or whatever the default name is in the SSL config file of your server). Log into the root user if needed.
+9. Configure permissions to allow openSSL to function (optional depending on the default permissions of your system)
+10. Generate the private key for the root CA. When prompted enter a passphrase that you can keep a secret. Make sure the permissions allow access
+11. Generate the root certificate. Enter the certificate details in as appropriate
+12. Update your openssl configuration to match your directory structure, root cert, and key as needed
+  * (Note that after this, in our implementation, we added a new csr directory to demoCA, which is optional)
+
+## Step 2: Issue certificates to the web servers with the CA
+1. SSH into the first web server that you will be certifying
+2. Generate a private key for the web server and a certificate signing request (CSR)
+3. SCP the CSR into the rootCA
+4. SSH into the CA and sign the CSR, which will generate a certificate (enter in the passphrase from earlier)
+5. Verify the certificate has been properly issue
+6. SCP the certificate back to the web server
+7. Repeat this process for the second web server (or for however many you are setting up)
+
+## Step 3: Install the SSL certificate and the private key on the web servers
+1. SSH to the first webserver
+2. Make sure apache is installed and updated
+3. Edit the SSL configuration (likely in /etc/apache2/sites-available/default-ssl.conf ) with the paths of your certificate and private key
+4. Enable the SSL module and SSL site configuration
+5. Restart apache. Verify that https is working by looking up the public ip in a web browser
+6. Configure the index page of your webserver to your organization’s needs (optional)
+7. Repeat for the other web server
+
+## Step 4: Trust the new certificates on each webserver
+1. SCP each server’s certificate to the other (or to however many web servers you are using)
+2. Add the other server’s certificate to each of the web servers trusted certificates, and update the ca certificates
+
+Step 5: Verify certificates are trusted and that the PKI is functional
+1. If you named the common name of your certificate other than the IP of your webserver, edit your /etc/hosts file to associate the IP with the name you listed on the certificate. For example, for web server A:
+2. From another web server, run curl with the -v tag to confirm that the SSL certificate has been accepted by this web server as a legitimate signed certificate 
+

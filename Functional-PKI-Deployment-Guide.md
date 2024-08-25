@@ -105,7 +105,15 @@ Needed:
 
 ## Step 4: Trust the new certificates on each webserver
 1. SCP each server’s certificate to the other (or to however many web servers you are using)
-2. Add the other server’s certificate to each of the web servers trusted certificates, and update the ca certificates
+
+> <img width="1030" alt="Screenshot 2024-08-25 at 5 35 06 PM" src="https://github.com/user-attachments/assets/8163d56e-9994-4622-9454-fed5682978c5">
+> <img width="1217" alt="Screenshot 2024-08-25 at 5 35 17 PM" src="https://github.com/user-attachments/assets/2028be0e-08e9-4a70-801e-31f763bae7fd">
+
+2. Add the other server’s certificate to each of the web servers trusted certificates, and update the ca certificates. Restart Apache
+
+> <img width="962" alt="Screenshot 2024-08-25 at 5 36 00 PM" src="https://github.com/user-attachments/assets/a0b81abb-5e30-4477-bfe0-16d5efccce21">
+> <img width="964" alt="Screenshot 2024-08-25 at 5 35 35 PM" src="https://github.com/user-attachments/assets/219e5674-f145-4179-a3c9-e86c0dadd2ed">
+
 
 ## Step 5: Verify certificates are trusted and that the PKI is functional
 1. If you named the common name of your certificate other than the IP of your webserver, edit your /etc/hosts file to associate the IP with the name you listed on the certificate. For example, for web server A:

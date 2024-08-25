@@ -11,16 +11,50 @@ Needed:
 > <img width="379" alt="Screenshot 2024-08-25 at 5 20 30 PM" src="https://github.com/user-attachments/assets/94ce3176-b33a-43ad-b055-218014a9d135">
 
 2. SCP transfer your key-pair into one of your web servers
+
+> <img width="1291" alt="Screenshot 2024-08-25 at 5 22 07 PM" src="https://github.com/user-attachments/assets/d761f44f-00f5-4dac-ae77-73fe470d5802">
+
 3. SSH into that webserver
+
+> <img width="1033" alt="Screenshot 2024-08-25 at 5 22 36 PM" src="https://github.com/user-attachments/assets/1ea62c60-8b64-4ec3-b92d-25527c1970dd">
+
 4. SCP transfer your key-pair into the Root CA from the web server
+
+> <img width="806" alt="Screenshot 2024-08-25 at 5 23 57 PM" src="https://github.com/user-attachments/assets/e56c1d74-8b88-460a-a680-926f46f4dc9e">
+
 5. Do a general update as well as an SSL update on the web server
+
+<img width="456" alt="Screenshot 2024-08-25 at 5 24 21 PM" src="https://github.com/user-attachments/assets/4521baa0-f99a-4b93-ba78-27adaf6fb922">
+
 6. SSH into the Root CA using its private IP
+
+> <img width="493" alt="Screenshot 2024-08-25 at 5 24 40 PM" src="https://github.com/user-attachments/assets/8b87fc2f-49f4-4bd6-9ba0-bddb213586b9">
+
 7. Do a general update as well as an SSL update on the Root CA
+
+> <img width="491" alt="Screenshot 2024-08-25 at 5 25 04 PM" src="https://github.com/user-attachments/assets/c41f1ca7-4e22-4730-a2d5-f1a1bbd0281a">
+
 8. Set up a working CA directory under the name of “demoCA” (or whatever the default name is in the SSL config file of your server). Log into the root user if needed.
+
+> <img width="597" alt="Screenshot 2024-08-25 at 5 25 22 PM" src="https://github.com/user-attachments/assets/980906bb-81a4-42c1-b9fd-1aa1fd222928">
+
 9. Configure permissions to allow openSSL to function (optional depending on the default permissions of your system)
-10. Generate the private key for the root CA. When prompted enter a passphrase that you can keep a secret. Make sure the permissions allow access
+
+> <img width="609" alt="Screenshot 2024-08-25 at 5 25 44 PM" src="https://github.com/user-attachments/assets/47ad8d12-c756-4199-bc24-694ca221e41e">
+
+10. Generate the private key for the root CA. If prompted enter a passphrase that you can keep a secret. Make sure the permissions allow access
+
+> <img width="621" alt="Screenshot 2024-08-25 at 5 26 04 PM" src="https://github.com/user-attachments/assets/3a676462-623c-44be-94c0-bc89c97a4cd1">
+> <img width="618" alt="Screenshot 2024-08-25 at 5 26 29 PM" src="https://github.com/user-attachments/assets/e28dfa91-fe75-4b35-a0e2-fd5643136985">
+
 11. Generate the root certificate. Enter the certificate details in as appropriate
+
+> <img width="980" alt="Screenshot 2024-08-25 at 5 26 52 PM" src="https://github.com/user-attachments/assets/ae79ae19-9d22-4ebf-8514-4e8c388edd3b">
+
 12. Update your openssl configuration to match your directory structure, root cert, and key as needed
+
+> <img width="786" alt="Screenshot 2024-08-25 at 5 27 13 PM" src="https://github.com/user-attachments/assets/d5b25745-7abb-4896-ad78-c9c8a040fc0d">
+
   * (Note that after this, in our implementation, we added a new csr directory to demoCA, which is optional)
 
 ## Step 2: Issue certificates to the web servers with the CA

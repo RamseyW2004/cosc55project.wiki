@@ -1,5 +1,6 @@
 Welcome to the cosc55project wiki! This is the cloud security solution for Moiz and Ramsey in COCS 55 Summer 2024. Our project is in the field of "Securing data in transit with a Public Key Infrastructure".
 
+* [Here](https://github.com/RamseyW2004/cosc55project/wiki/Problem-and-Solution-Overview) is an overview of **the problem and our solution.**
 * [Here](https://github.com/RamseyW2004/cosc55project/wiki/Functional-PKI-Deployment-Guide) is a guide to **deploy the PKI.**
 * [Here](https://github.com/RamseyW2004/cosc55project/wiki/Functional-Cloud-Deployment-Guide) is a guide to **deploy the cloud environment** in AWS.
 * [Here](https://github.com/RamseyW2004/cosc55project/wiki/Troubleshooting) are some **troubleshooting** tips.

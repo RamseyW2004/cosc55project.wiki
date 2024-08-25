@@ -1,6 +1,7 @@
 Working Diagram
 
-![25 PKI cosc55 diagram moiz ramsey drawio](https://github.com/user-attachments/assets/f53fa5d6-7da8-4b1c-a60f-9dae37278085)
+![25 PKI cosc55 diagram moiz ramsey drawio](https://github.com/user-attachments/assets/2a3150b6-597b-47dd-be3b-2037a7db7b26)
+
 
 
 Draft Diagram from development (two-tier)

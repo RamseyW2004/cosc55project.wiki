@@ -84,9 +84,22 @@ Needed:
 ## Step 3: Install the SSL certificate and the private key on the web servers
 1. SSH to the first webserver
 2. Make sure apache is installed and updated
-3. Edit the SSL configuration (likely in /etc/apache2/sites-available/default-ssl.conf ) with the paths of your certificate and private key
+
+> <img width="431" alt="Screenshot 2024-08-25 at 5 31 21 PM" src="https://github.com/user-attachments/assets/2d7ed73b-2684-4278-b05a-36ccc6a1abd1">
+
+3. Edit the Apache SSL configuration (likely in /etc/apache2/sites-available/default-ssl.conf ) with the paths of your certificate and private key
+
+> <img width="861" alt="Screenshot 2024-08-25 at 5 32 05 PM" src="https://github.com/user-attachments/assets/f0d6064d-f094-4609-beec-e5b587ca3e8a">
+
 4. Enable the SSL module and SSL site configuration
-5. Restart apache. Verify that https is working by looking up the public ip in a web browser
+
+> <img width="892" alt="Screenshot 2024-08-25 at 5 32 37 PM" src="https://github.com/user-attachments/assets/63c88e0d-a133-4915-b646-c3218f181206">
+> <img width="882" alt="Screenshot 2024-08-25 at 5 32 58 PM" src="https://github.com/user-attachments/assets/8ae760f7-24c9-44c1-a014-782ce0a33d2f">
+
+5. Restart apache. Verify that https is working by looking up the public ip in a web browser. It should give you a warning that the certificate is self-signed, which is ok for accessing from the internet (the PKI is only meant to ensure internal identity within the organization. To do otherwise would require a browser-recognized CA)
+
+> <img width="735" alt="Screenshot 2024-08-25 at 5 33 21 PM" src="https://github.com/user-attachments/assets/80b79ce1-9229-4483-8d23-c8c7b7651795">
+
 6. Configure the index page of your webserver to your organization’s needs (optional)
 7. Repeat for the other web server
 

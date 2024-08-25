@@ -1,6 +1,7 @@
 ### General
 * Keep track of your IPs! It is very easy to forget where you are in a terminal, and you don't want to accidentally set up a CA directory in the webserver...
-* Remember where you put files in the CA! If you are using relative paths, then run the commands from the right starting point. It may be easier for you to write down the absolute paths to the files you create on a piece of paper, and reference that. Use absolute paths where possible in commands, it makes your life easier
+* Remember where you put files in the CA! If you are using relative paths, then run the commands from the right starting point. It may be easier for you to write down the absolute paths to the files you create on a piece of paper, and reference that. 
+* Use absolute paths where possible in commands, it makes your life easier
 
 ### Certificate information
 * When generating the root certificate and CSRs, make sure you are consistent with the information you enter. Even a small difference in locale, organization name, etc will cause SSL to generate an error when checking the certificates against each other. Only the common name should be different

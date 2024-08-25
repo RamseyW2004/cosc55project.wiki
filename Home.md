@@ -7,7 +7,6 @@ Welcome to the cosc55project wiki! This is the cloud security solution for Moiz 
 * [Here](https://github.com/RamseyW2004/cosc55project/wiki/System-Deployment-Plan) is an abstract **system deployment plan.**
 * [Here](https://github.com/RamseyW2004/cosc55project/wiki/Diagram) is a **diagram** of the architecture.
 * [Here](https://github.com/RamseyW2004/cosc55project/wiki/References) are a list of **references** we consulted throughout the development of our solution.
+* [Here](https://github.com/RamseyW2004/cosc55project/wiki/Progress-Dump) are some past attempts at a solution.
 * [Here](https://github.com/RamseyW2004/cosc55project/wiki/Troubleshooting) are some **troubleshooting** tips.
-
-
 

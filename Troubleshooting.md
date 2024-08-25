@@ -9,7 +9,7 @@
 
 ### Subnets
 * To connect to a private subnet, you will have to first SSH into an EC2 instance in a public subnet. You can have a separate Bastion Host instance for this purpose, but you can also just use your webservers.
-* To SSH into a private subnet, you use the private IP
+* To SSH into a private subnet, you use the private IP of the server
 
 ### Configuration
 * SSL will look for certain files in certain places depending on how you configure the ssl configuration file in /etc/ssl, so review that if you are having trouble signing certificates
